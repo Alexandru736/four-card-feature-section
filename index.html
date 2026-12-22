@@ -5,39 +5,53 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Four card feature section</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+  <title>Frontend Mentor | Four card feature section</title>
 </head>
 <body>
-  
-  Reliable, efficient delivery
-  Powered by Technology
-
-  Our Artificial Intelligence powered tools use millions of project data points 
-  to ensure that your project is successful
-
-  Supervisor
-  Monitors activity to identify project roadblocks
-
-  Team Builder
-  Scans our talent network to create the optimal team for your project
-
-  Karma
-  Regularly evaluates our talent to ensure quality
-
-  Calculator
-  Uses data from past projects to provide better delivery estimates
-
-  
-      <footer class="attribution">
-      Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-      Coded by <a href="#">Your Name Here</a>.
-    </footer>
+  <main class="page">
+    <section class="page-introduction">
+      <h1 class="page-title">
+        <p class="light-font-weight">Reliable, efficient delivery</p>
+        <p class="semibold-font-weight">Powered by Technology</p>
+      </h1>
+      <p class="page-description">
+        Our Artificial Intelligence powered tools use millions of project data points 
+        to ensure that your project is successful
+      </p>
+    </section>
+    <div class="card-grid">
+      <div class="card-wrapper cyan">
+        <div class="card-text">
+          <span class="card-title">Supervisor</span>
+          <span class="card-content">Monitors activity to identify project roadblocks</span>
+        </div>
+        <img class="card-icon" src="images/icon-supervisor.svg" alt="This is a supervisor icon.">
+      </div>
+      <div class="card-wrapper red">
+        <div class="card-text">
+          <span class="card-title">Team Builder</span>
+          <span class="card-content">Scans our talent network to create the optimal team for your project</span>
+        </div>
+        <img class="card-icon" src="images/icon-team-builder.svg" alt="This is a builder icon.">
+      </div>
+      <div class="card-wrapper orange">
+        <div class="card-text">
+          <span class="card-title">Karma</span>
+          <span class="card-content">Regularly evaluates our talent to ensure quality</span> 
+        </div>
+        <img class="card-icon" src="images/icon-karma.svg" alt="This is a karma icon.">
+      </div>
+      <div class="card-wrapper blue">
+        <div class="card-text">
+          <span class="card-title">Calculator</span>
+          <span class="card-content">Uses data from past projects to provide better delivery estimates</span>
+        </div>
+        <img class="card-icon" src="images/icon-calculator.svg" alt="This is a calculator icon.">
+      </div>
+    </div>
+  </main>
 </body>
 </html>
