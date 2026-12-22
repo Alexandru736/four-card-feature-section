@@ -99,7 +99,49 @@ body .page .page-introduction .page-description {
 @media (min-width: 768px) {
   .card-grid {
     display: grid;
+    grid-template: 1fr 1fr 1fr/1fr 1fr;
+  }
+  .card-grid .card-wrapper.red {
+    grid-row: 1/1;
+    grid-column: 1/span 2;
+    justify-self: center;
+  }
+  .card-grid .card-wrapper.cyan {
+    grid-column: 1/1;
+    grid-row: 2/2;
+  }
+  .card-grid .card-wrapper.orange {
+    grid-column: 2/2;
+    grid-row: 2/2;
+  }
+  .card-grid .card-wrapper.blue {
+    grid-row: 3/3;
+    grid-column: 1/span 2;
+    justify-self: center;
+  }
+}
+@media (min-width: 1440px) {
+  .card-grid {
+    display: grid;
     grid-template: 1fr 1fr/1fr 1fr 1fr;
+  }
+  .card-grid .card-wrapper.cyan {
+    grid-column: 1/1;
+    grid-row: 1/span 2;
+    align-self: center;
+  }
+  .card-grid .card-wrapper.red {
+    grid-column: 2/2;
+    grid-row: 1/1;
+  }
+  .card-grid .card-wrapper.orange {
+    grid-column: 2/2;
+    grid-row: 2/2;
+  }
+  .card-grid .card-wrapper.blue {
+    grid-column: 3/3;
+    grid-row: 1/span 2;
+    align-self: center;
   }
 }
 
