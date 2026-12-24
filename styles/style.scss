@@ -1,5 +1,4 @@
 @use 'base';
-@use 'mixin';
 
 body {
     font-size: 16px;
@@ -32,6 +31,7 @@ body {
                 display: flex;
                 flex-direction: column;
                 justify-content: center;
+                text-align: center;
                 
                 .light-font-weight {
                     font-weight: base.$extralight-weight;
@@ -43,8 +43,9 @@ body {
             }
 
             .page-description {
-                text-align: center;
+                max-width: 19.75rem;
                 line-height: 140%;
+                text-align: center;
             }
         }
     }
@@ -63,6 +64,7 @@ body {
         gap: 2rem;
         box-shadow: 0 0.9375rem 1.875rem -0.6875rem base.$shadow-color;
         background-color: base.$white;
+        max-width: 19.625rem;
 
         &.orange {
             border-top: 0.25rem solid base.$orange;
@@ -109,11 +111,27 @@ body {
 }
 
 @media (min-width: 768px) {
+
+    body {
+        .page {
+            .page-introduction {
+                .page-title {
+                    font-size: 2.25rem;
+                }
+
+                .page-description {
+                    max-width: 33.75rem;
+                }
+            }
+        }
+    }
+
     .card-grid {
         display: grid;
         grid-template: 1fr 1fr 1fr / 1fr 1fr;
     
         .card-wrapper {
+
             &.red {
                 grid-row: 1 / 1;
                 grid-column: 1 / span 2;
@@ -141,10 +159,11 @@ body {
 
 @media (min-width: 1440px) {
     .card-grid {
-        display: grid;
         grid-template: 1fr 1fr / 1fr 1fr 1fr;
     
         .card-wrapper {
+            max-width: 21.875rem;
+
             &.cyan {
                 grid-column: 1 / 1;
                 grid-row: 1 / span 2;
